@@ -502,3 +502,38 @@
 | env_train_car |  | 1등 객차 |
 | env_village |  | 러시아 마을 |
 | nevagrad_1p | 네바그라드 | 종착역 세로 시안 |
+
+---
+
+# si-ran 미리보기 모음
+
+전체 목록: https://dongdongyee07.github.io/siran/
+
+| 묶음 | 짧은 주소 |
+|---|---|
+| 인물 행동·장면 컷 (051~080, 완료분) | https://dongdongyee07.github.io/siran/act/ |
+| 야수 144종 (제미나이 확정본) | https://dongdongyee07.github.io/siran/beasts/ |
+| 야수 실패작 (NovelAI판 원본·변종·제외 컷) | https://dongdongyee07.github.io/siran/beasts-old/ |
+| 배경 179곳 (글자 없음) | https://dongdongyee07.github.io/siran/bg/ |
+| 배경 179곳 (한국어 이름) | https://dongdongyee07.github.io/siran/bgk/ |
+| 지도 51장 | https://dongdongyee07.github.io/siran/maps/ |
+
+# 지도
+
+이미지 주소 규칙: `https://dongdongyee07.github.io/m/코드.webp`
+- `map01`~`map11`: 열한 도시 지도(표식 없음). 01 제4갱도 지선, 02 시비르 본선, 03 캬흐타, 04 우랄, 05 즈베니고르, 06 네바그라드, 07 발트-그렌체, 08 카르본스크, 09 스테프노예, 10 트라페준트, 11 캅카스
+- `mapko01`~, `mapen01`~, `mapkoen01`~: 표식 합성 한국어 / 영어 / 한영 병기
+- `world1`~`world6`: 러시아 내부 권역도와 제국 전도(새 그림), `designabc`: 디자인 시안 비교
+- 원래 파일 이름 대응: `n/mapping.json`의 `m/` 항목
+
+# 야수 실패작 (NovelAI판)
+
+이미지 주소 규칙: `https://dongdongyee07.github.io/n/코드_번호.webp`
+- `N001`~`N144`: 원본 144종, `N016B` 등: 변종(082는 `N082C`), `X017` 등: 사람이 섞여 쓰지 않기로 한 컷
+- 번호 01~10은 기본 컷(도감, 머리, 조우, 위협, 공격, 부상, 쓰러짐, 부산물, 09·10), 그 뒤는 배경 없는 도감 원본과 대안 컷
+- 번호와 원래 파일 이름의 대응: `n/mapping.json`
+- 웹용으로 작게(가로 704px) 줄였다.
+
+# 인물 행동·장면 컷
+
+`i/코드_051.webp`~`i/코드_080.webp` (완료된 인물만)
