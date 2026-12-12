@@ -7,8 +7,8 @@
 | 코드 | 이름 | 링크 | 상태 |
 |---|---|---|---|
 | DZ | 드로즈도프 | https://dongdongyee07.github.io/DZ | 000~050 |
-| ST | 스테판 | https://dongdongyee07.github.io/ST | 000~050 |
-| SV | 사바 | https://dongdongyee07.github.io/SV | 000~050 |
+| ST | 스테판 | https://dongdongyee07.github.io/ST | 000~080 (행동 컷 포함) |
+| SV | 사바 | https://dongdongyee07.github.io/SV | 000~080 (행동 컷 포함) |
 | BR | 베레스타 | https://dongdongyee07.github.io/BR | 000~050 |
 | KZ | 카지미에시 | https://dongdongyee07.github.io/KZ | 000~050 |
 | GN | 그루냐 | https://dongdongyee07.github.io/GN | 000~050 |
@@ -47,7 +47,7 @@
 | NI | 황태자 니콜라이 | https://dongdongyee07.github.io/NI | 000~050 |
 | SL | 스트렐초프 | https://dongdongyee07.github.io/SL | 000~050 |
 | IN | 인노켄티 | https://dongdongyee07.github.io/IN | 000~050 |
-| KF | 크라프트 | https://dongdongyee07.github.io/KF | 000~050 |
+| KF | 크라프트 | https://dongdongyee07.github.io/KF | 000~061, 066 (행동 컷 포함) |
 | SF | 세라피온 | https://dongdongyee07.github.io/SF | 000~050 |
 | LR | 루케리야 | https://dongdongyee07.github.io/LR | 000~050 |
 | NN | 네닐라 | https://dongdongyee07.github.io/NN | 000~050 |
@@ -62,21 +62,21 @@
 | SS | 스타시스 | https://dongdongyee07.github.io/SS | 000~050 |
 | PL | 파블로프 | https://dongdongyee07.github.io/PL | 000~050 |
 | AV | 아바쿰 | https://dongdongyee07.github.io/AV | 000~050 |
-| LD | 리디야 | https://dongdongyee07.github.io/LD | 000~050 |
+| LD | 리디야 | https://dongdongyee07.github.io/LD | 000~080 (행동 컷 포함) |
 | SA | 사벨리 | https://dongdongyee07.github.io/SA | 000~050 |
 | UT | 울리타 | https://dongdongyee07.github.io/UT | 000~050 |
 | DF | 도로페이 | https://dongdongyee07.github.io/DF | 000~050 |
 | FT | 포티 | https://dongdongyee07.github.io/FT | 000~050 |
 | CH | 체르넨코 | https://dongdongyee07.github.io/CH | 000~050 |
 | GZ | 그루즈드 | https://dongdongyee07.github.io/GZ | 000~050 |
-| KR | 흐리스티나 | https://dongdongyee07.github.io/KR | 000~050 |
+| KR | 흐리스티나 | https://dongdongyee07.github.io/KR | 000~080 (행동 컷 포함) |
 | SO | 솔로미야 | https://dongdongyee07.github.io/SO | 000~050 |
 | GV | 가브릴라 | https://dongdongyee07.github.io/GV | 000~050 |
 | LA | 라다 | https://dongdongyee07.github.io/LA | 000~050 |
 | FL | 필라레트 | https://dongdongyee07.github.io/FL | 000~050 |
 | YM | 예멜랴 | https://dongdongyee07.github.io/YM | 000~050 |
 | VR | 베라 | https://dongdongyee07.github.io/VR | 000~050 |
-| AS | 아이술루 | https://dongdongyee07.github.io/AS | 000~050 |
+| AS | 아이술루 | https://dongdongyee07.github.io/AS | 000~080 (행동 컷 포함) |
 | US | 우샤코프 | https://dongdongyee07.github.io/US | 000~050 |
 | AT | 아나스타스 | https://dongdongyee07.github.io/AT | 000~050 |
 | SN | 사티나이 | https://dongdongyee07.github.io/SN | 000~050 |
@@ -86,7 +86,7 @@
 | TV | 타라소프 | https://dongdongyee07.github.io/TV | 000~050 |
 | EM | 에밀리안 | https://dongdongyee07.github.io/EM | 000~050 |
 | KO | 코르프 | https://dongdongyee07.github.io/KO | 000~050 |
-| AB | 아슬란베크 | https://dongdongyee07.github.io/AB | 000~050 |
+| AB | 아슬란베크 | https://dongdongyee07.github.io/AB | 000~080 (행동 컷 포함) |
 | BV | 보로비크 | https://dongdongyee07.github.io/BV | 000~050 |
 | ZR | 자우르 | https://dongdongyee07.github.io/ZR | 000~050 |
 | TA | 타미라 | https://dongdongyee07.github.io/TA | 000~050 |
@@ -99,7 +99,7 @@
 | RD | 루다 | https://dongdongyee07.github.io/RD | 000~050 |
 | DE | 드레마 | https://dongdongyee07.github.io/DE | 000~050 |
 | BO | 보르 | https://dongdongyee07.github.io/BO | 000~050 |
-| AD | 애시다운 | https://dongdongyee07.github.io/AD | 000~050 |
+| AD | 애시다운 | https://dongdongyee07.github.io/AD | 000~080 (행동 컷 포함) |
 | FN | 페널 | https://dongdongyee07.github.io/FN | 000~050 |
 | CW | 콜드웰 | https://dongdongyee07.github.io/CW | 000~050 |
 | WX | 확스턴 | https://dongdongyee07.github.io/WX | 000~050 |
@@ -124,7 +124,7 @@
 | OG | 오가타 | https://dongdongyee07.github.io/OG | 000~050 |
 | HY | 하야시 | https://dongdongyee07.github.io/HY | 000~050 |
 | DC | 몽클레르 | https://dongdongyee07.github.io/DC | 000~050 |
-| EE | 생라파엘 | https://dongdongyee07.github.io/EE | 000~050 |
+| EE | 생라파엘 | https://dongdongyee07.github.io/EE | 000~080 (행동 컷 포함) |
 | GB | 베르나르 | https://dongdongyee07.github.io/GB | 000~050 |
 | AC | 콜트레인 | https://dongdongyee07.github.io/AC | 001만 |
 | AN | 아니심 | https://dongdongyee07.github.io/AN | 001만 |
