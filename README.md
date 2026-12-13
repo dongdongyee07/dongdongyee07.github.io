@@ -31,7 +31,7 @@
 | SD | 쑨 더하이 | https://dongdongyee07.github.io/SD | 000~022 |
 | IP | 이폴리트 | https://dongdongyee07.github.io/IP | 000~022 |
 | PH | 프로호르 | https://dongdongyee07.github.io/PH | 000~022 |
-| DB | 도브리냐 | https://dongdongyee07.github.io/DB | 000~022 |
+| DB | 도브리냐 | https://dongdongyee07.github.io/DB | 000~022 (2026-12-14 새 초상) |
 | MY | 미르자 유누스 | https://dongdongyee07.github.io/MY | 000~022 |
 | KU | 쿠즈마 | https://dongdongyee07.github.io/KU | 000~022 |
 | MF | 마르파 | https://dongdongyee07.github.io/MF | 000~022 |
@@ -50,17 +50,17 @@
 | SL | 스트렐초프 | https://dongdongyee07.github.io/SL | 000~022 |
 | IN | 인노켄티 | https://dongdongyee07.github.io/IN | 000~022 |
 | KF | 크라프트 | https://dongdongyee07.github.io/KF | 000~034 |
-| SF | 세라피온 | https://dongdongyee07.github.io/SF | 000~022 |
+| SF | 세라피온 | https://dongdongyee07.github.io/SF | 000~022 (2026-12-14 새 초상) |
 | LR | 루케리야 | https://dongdongyee07.github.io/LR | 000~022 |
 | NN | 네닐라 | https://dongdongyee07.github.io/NN | 000~022 |
-| ER | 에로 | https://dongdongyee07.github.io/ER | 000~022 |
+| ER | 에로 | https://dongdongyee07.github.io/ER | 000~022 (2026-12-14 새 초상) |
 | BG | 베르크 | https://dongdongyee07.github.io/BG | 000~022 |
 | OA | 오나 | https://dongdongyee07.github.io/OA | 000~022 |
 | HN | 한나 | https://dongdongyee07.github.io/HN | 000~022 |
 | YA | 야코프 | https://dongdongyee07.github.io/YA | 000~022 |
 | FX | 펠릭스 | https://dongdongyee07.github.io/FX | 000~022 |
 | VV | 바르바라 | https://dongdongyee07.github.io/VV | 000~022 |
-| LZ | 라자레프 | https://dongdongyee07.github.io/LZ | 000~022 |
+| LZ | 라자레프 | https://dongdongyee07.github.io/LZ | 000~022 (2026-12-14 새 초상) |
 | SS | 스타시스 | https://dongdongyee07.github.io/SS | 000~022 |
 | PL | 파블로프 | https://dongdongyee07.github.io/PL | 000~022 |
 | AV | 아바쿰 | https://dongdongyee07.github.io/AV | 000~022 |
@@ -95,7 +95,7 @@
 | EL | 엘리세이 | https://dongdongyee07.github.io/EL | 000~022 |
 | GS | 가산 | https://dongdongyee07.github.io/GS | 000~022 |
 | HV | 호반네스 | https://dongdongyee07.github.io/HV | 000~022 |
-| MH | 메흐디 | https://dongdongyee07.github.io/MH | 000~022 |
+| MH | 메흐디 | https://dongdongyee07.github.io/MH | 000~022 (2026-12-14 새 초상) |
 | OZ | 오라즈 | https://dongdongyee07.github.io/OZ | 000~022 |
 | VS | 베스나 | https://dongdongyee07.github.io/VS | 000~022 |
 | RD | 루다 | https://dongdongyee07.github.io/RD | 000~022 |
@@ -109,7 +109,7 @@
 | HZ | 홀체르 | https://dongdongyee07.github.io/HZ | 000~022 |
 | BT | 브란트 | https://dongdongyee07.github.io/BT | 000~022 |
 | LM | 레만 | https://dongdongyee07.github.io/LM | 000~022 |
-| KL | 켈러 | https://dongdongyee07.github.io/KL | 000~022 |
+| KL | 켈러 | https://dongdongyee07.github.io/KL | 000~022 (2026-12-14 새 초상) |
 | RT | 라이틀 | https://dongdongyee07.github.io/RT | 000~022 |
 | YL | 일마즈 | https://dongdongyee07.github.io/YL | 000~022 |
 | OH | 오르한 | https://dongdongyee07.github.io/OH | 000~022 |
@@ -119,7 +119,7 @@
 | GW | 관 원산 | https://dongdongyee07.github.io/GW | 000~022 |
 | LJ | 라마 졸번 | https://dongdongyee07.github.io/LJ | 000~022 |
 | YO | 염 노인 | https://dongdongyee07.github.io/YO | 000~022 |
-| TE | 테무르 | https://dongdongyee07.github.io/TE | 000~022 |
+| TE | 테무르 | https://dongdongyee07.github.io/TE | 000~022 (2026-12-14 새 초상) |
 | ED | 에르데넨 | https://dongdongyee07.github.io/ED | 000~022 |
 | AR | 아라키 | https://dongdongyee07.github.io/AR | 000~022 |
 | MR | 모리 | https://dongdongyee07.github.io/MR | 000~022 |
@@ -133,7 +133,7 @@
 | GG | 게오르기 | https://dongdongyee07.github.io/GG | 000~022 |
 | KP | 쿠프리얀 | https://dongdongyee07.github.io/KP | 000~022 |
 | LK | 루키얀 | https://dongdongyee07.github.io/LK | 000~022 |
-| MV | 마트베이 | https://dongdongyee07.github.io/MV | 000~021 |
+| MV | 마트베이 | https://dongdongyee07.github.io/MV | 000~022 (2026-12-14 새 초상) |
 | NF | 니키포르 | https://dongdongyee07.github.io/NF | 000~021 |
 | NZ | 나자르 | https://dongdongyee07.github.io/NZ | 000~022 |
 | OR | 오를렌코 | https://dongdongyee07.github.io/OR | 000~022 |
