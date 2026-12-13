@@ -86,7 +86,7 @@
 | AH | 아르샤크 | https://dongdongyee07.github.io/AH | 000~022 |
 | ZL | 젤레나 | https://dongdongyee07.github.io/ZL | 000~022 (2026-12-14 새 초상) |
 | TV | 타라소프 | https://dongdongyee07.github.io/TV | 000~021 |
-| EM | 에밀리안 | https://dongdongyee07.github.io/EM | 000~022 |
+| EM | 에밀리안 | https://dongdongyee07.github.io/EM | 000~022 (2026-12-14 새 초상) |
 | KO | 코르프 | https://dongdongyee07.github.io/KO | 000~022 |
 | AB | 아슬란베크 | https://dongdongyee07.github.io/AB | 000~052 |
 | BV | 보로비크 | https://dongdongyee07.github.io/BV | 000~022 (2026-12-14 새 초상) |
@@ -114,7 +114,7 @@
 | YL | 일마즈 | https://dongdongyee07.github.io/YL | 000~022 |
 | OH | 오르한 | https://dongdongyee07.github.io/OH | 000~022 |
 | RS | 레쉰 파샤 | https://dongdongyee07.github.io/RS | 000~022 |
-| ZE | 제키 | https://dongdongyee07.github.io/ZE | 000~022 |
+| ZE | 제키 | https://dongdongyee07.github.io/ZE | 000~022 (2026-12-14 새 초상) |
 | DV | 다부트 | https://dongdongyee07.github.io/DV | 000~022 |
 | GW | 관 원산 | https://dongdongyee07.github.io/GW | 000~022 |
 | LJ | 라마 졸번 | https://dongdongyee07.github.io/LJ | 000~022 |
@@ -127,7 +127,7 @@
 | HY | 하야시 | https://dongdongyee07.github.io/HY | 000~022 (2026-12-14 새 초상) |
 | DC | 몽클레르 | https://dongdongyee07.github.io/DC | 000~022 |
 | EE | 생라파엘 | https://dongdongyee07.github.io/EE | 000~052 |
-| GB | 베르나르 | https://dongdongyee07.github.io/GB | 000~022 |
+| GB | 베르나르 | https://dongdongyee07.github.io/GB | 000~022 (2026-12-14 새 초상) |
 | AC | 콜트레인 | https://dongdongyee07.github.io/AC | 000~052 |
 | AN | 아니심 | https://dongdongyee07.github.io/AN | 000~043 |
 | GG | 게오르기 | https://dongdongyee07.github.io/GG | 000~022 |
@@ -141,7 +141,7 @@
 | RH | 홀러웨이 | https://dongdongyee07.github.io/RH | 000~022 |
 | SC | 크로 | https://dongdongyee07.github.io/SC | 000~022 |
 | SP | 스피리돈 | https://dongdongyee07.github.io/SP | 000~022 |
-| TM | 티모페이 | https://dongdongyee07.github.io/TM | 000~022 |
+| TM | 티모페이 | https://dongdongyee07.github.io/TM | 000~022 (2026-12-14 새 초상) |
 | YG | 예고르 | https://dongdongyee07.github.io/YG | 000~022 |
 | YR | 예레메이 | https://dongdongyee07.github.io/YR | 000~022 |
 | ZK | 자하르 | https://dongdongyee07.github.io/ZK | 000~022 |
