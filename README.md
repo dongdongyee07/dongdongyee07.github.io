@@ -9,21 +9,21 @@
 | 코드 | 이름 | 링크 | 상태 |
 |---|---|---|---|
 | DZ | 드로즈도프 | https://dongdongyee07.github.io/DZ | 000~022 |
-| ST | 스테판 | https://dongdongyee07.github.io/ST | 000~051 |
-| SV | 사바 | https://dongdongyee07.github.io/SV | 000~051 |
+| ST | 스테판 | https://dongdongyee07.github.io/ST | 000~052 (2026-12-14 새 초상) |
+| SV | 사바 | https://dongdongyee07.github.io/SV | 000~052 (2026-12-14 새 초상) |
 | BR | 베레스타 | https://dongdongyee07.github.io/BR | 000~022 |
 | KZ | 카지미에시 | https://dongdongyee07.github.io/KZ | 000~022 |
 | GN | 그루냐 | https://dongdongyee07.github.io/GN | 000~022 |
-| TR | 테렌티 | https://dongdongyee07.github.io/TR | 000~022 |
+| TR | 테렌티 | https://dongdongyee07.github.io/TR | 000~022 (2026-12-14 새 초상) |
 | ON | 오누프리 | https://dongdongyee07.github.io/ON | 000~022 |
-| NK | 니칸드르 | https://dongdongyee07.github.io/NK | 000~022 |
-| BL | 벨랴예프 | https://dongdongyee07.github.io/BL | 000~022 |
+| NK | 니칸드르 | https://dongdongyee07.github.io/NK | 000~022 (2026-12-14 새 초상) |
+| BL | 벨랴예프 | https://dongdongyee07.github.io/BL | 000~022 (2026-12-14 새 초상) |
 | YD | 예브도키야 | https://dongdongyee07.github.io/YD | 000~022 |
 | AK | 아쿨리나 | https://dongdongyee07.github.io/AK | 000~022 |
 | UG | 울게리 | https://dongdongyee07.github.io/UG | 000~022 |
 | GR | 게라심 | https://dongdongyee07.github.io/GR | 000~022 |
 | FV | 페브로니야 | https://dongdongyee07.github.io/FV | 000~022 |
-| LV | 레프 | https://dongdongyee07.github.io/LV | 000~022 |
+| LV | 레프 | https://dongdongyee07.github.io/LV | 000~022 (2026-12-14 새 초상) |
 | TS | 타라스 | https://dongdongyee07.github.io/TS | 000~022 |
 | VL | 폰 리벤 | https://dongdongyee07.github.io/VL | 000~022 |
 | BB | 바트바야르 | https://dongdongyee07.github.io/BB | 000~022 |
@@ -84,12 +84,12 @@
 | SN | 사티나이 | https://dongdongyee07.github.io/SN | 000~022 |
 | MN | 마리아나 | https://dongdongyee07.github.io/MN | 000~022 |
 | AH | 아르샤크 | https://dongdongyee07.github.io/AH | 000~022 |
-| ZL | 젤레나 | https://dongdongyee07.github.io/ZL | 000~022 |
+| ZL | 젤레나 | https://dongdongyee07.github.io/ZL | 000~022 (2026-12-14 새 초상) |
 | TV | 타라소프 | https://dongdongyee07.github.io/TV | 000~021 |
 | EM | 에밀리안 | https://dongdongyee07.github.io/EM | 000~022 |
 | KO | 코르프 | https://dongdongyee07.github.io/KO | 000~022 |
 | AB | 아슬란베크 | https://dongdongyee07.github.io/AB | 000~052 |
-| BV | 보로비크 | https://dongdongyee07.github.io/BV | 000~022 |
+| BV | 보로비크 | https://dongdongyee07.github.io/BV | 000~022 (2026-12-14 새 초상) |
 | ZR | 자우르 | https://dongdongyee07.github.io/ZR | 000~022 |
 | TA | 타미라 | https://dongdongyee07.github.io/TA | 000~022 |
 | EL | 엘리세이 | https://dongdongyee07.github.io/EL | 000~022 |
@@ -124,7 +124,7 @@
 | AR | 아라키 | https://dongdongyee07.github.io/AR | 000~022 |
 | MR | 모리 | https://dongdongyee07.github.io/MR | 000~022 |
 | OG | 오가타 | https://dongdongyee07.github.io/OG | 000~022 |
-| HY | 하야시 | https://dongdongyee07.github.io/HY | 000~022 |
+| HY | 하야시 | https://dongdongyee07.github.io/HY | 000~022 (2026-12-14 새 초상) |
 | DC | 몽클레르 | https://dongdongyee07.github.io/DC | 000~022 |
 | EE | 생라파엘 | https://dongdongyee07.github.io/EE | 000~052 |
 | GB | 베르나르 | https://dongdongyee07.github.io/GB | 000~022 |
