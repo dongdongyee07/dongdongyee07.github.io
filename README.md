@@ -103,7 +103,7 @@
 | BO | 보르 | https://dongdongyee07.github.io/BO | 000~022 |
 | AD | 애시다운 | https://dongdongyee07.github.io/AD | 000~052 |
 | FN | 페널 | https://dongdongyee07.github.io/FN | 000~022 |
-| CW | 콜드웰 | https://dongdongyee07.github.io/CW | 000~022 |
+| CW | 콜드웰 | https://dongdongyee07.github.io/CW | 000~022 (2026-12-14 새 초상) |
 | WX | 확스턴 | https://dongdongyee07.github.io/WX | 000~022 |
 | RE | 리드 | https://dongdongyee07.github.io/RE | 000~022 |
 | HZ | 홀체르 | https://dongdongyee07.github.io/HZ | 000~022 |
