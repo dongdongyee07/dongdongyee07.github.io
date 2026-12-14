@@ -130,14 +130,14 @@
 | GB | 베르나르 | https://dongdongyee07.github.io/GB | 001~023 (2026-12-14 새 초상) |
 | AC | 콜트레인 | https://dongdongyee07.github.io/AC | 001~053 (2026-12-14 새 초상) |
 | AN | 아니심 | https://dongdongyee07.github.io/AN | 001~044 |
-| GG | 게오르기 | https://dongdongyee07.github.io/GG | 001~023 |
-| KP | 쿠프리얀 | https://dongdongyee07.github.io/KP | 001~023 |
+| GG | 게오르기 | https://dongdongyee07.github.io/GG | 001~023 (2026-12-14 새 초상) |
+| KP | 쿠프리얀 | https://dongdongyee07.github.io/KP | 001~023 (2026-12-14 새 초상) |
 | LK | 루키얀 | https://dongdongyee07.github.io/LK | 001~023 (2026-12-14 새 초상) |
 | MV | 마트베이 | https://dongdongyee07.github.io/MV | 001~023 (2026-12-14 새 초상) |
 | NF | 니키포르 | https://dongdongyee07.github.io/NF | 001~023 (2026-12-14 새 초상) |
 | NZ | 나자르 | https://dongdongyee07.github.io/NZ | 001~023 (2026-12-14 새 초상) |
 | OR | 오를렌코 | https://dongdongyee07.github.io/OR | 001~023 (2026-12-14 새 초상) |
-| PV | 파벨 | https://dongdongyee07.github.io/PV | 001~023 |
+| PV | 파벨 | https://dongdongyee07.github.io/PV | 001~023 (2026-12-14 새 초상) |
 | RH | 홀러웨이 | https://dongdongyee07.github.io/RH | 001~023 |
 | SC | 크로 | https://dongdongyee07.github.io/SC | 001~023 (2026-12-14 새 초상) |
 | SP | 스피리돈 | https://dongdongyee07.github.io/SP | 001~023 (2026-12-14 새 초상) |
