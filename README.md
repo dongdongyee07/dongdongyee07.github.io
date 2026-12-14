@@ -541,6 +541,11 @@
 `i/코드_051.webp`~`i/코드_080.webp` (완료된 인물만)
 
 | OL | 올레샤 | https://dongdongyee07.github.io/OL | 001~023 (2026-12-14 새 초상) |
+| LI | 리시카 | https://dongdongyee07.github.io/LI | 001~023 (2026-12-14 새 초상) |
+| SU | 수란 | https://dongdongyee07.github.io/SU | 001~023 (2026-12-14 새 초상) |
+| MS | 미로슬라바 | https://dongdongyee07.github.io/MS | 001~023 (2026-12-14 새 초상) |
+| UN | 우스티냐 | https://dongdongyee07.github.io/UN | 001~023 (2026-12-14 새 초상) |
+| VO | 보이슬라프 | https://dongdongyee07.github.io/VO | 001~023 (2026-12-14 새 초상) |
 
 ## 단역 68종 (이름 없는 인물, 얼굴을 가림)
 
@@ -606,3 +611,13 @@
 | X56 | 일본 영사관원 | https://dongdongyee07.github.io/X56 | 001~010 |
 | X57 | 독일 장교 | https://dongdongyee07.github.io/X57 | 001~010 |
 | X58 | 여자 유형수 | https://dongdongyee07.github.io/X58 | 001~010 |
+| X59 | 갱도민 남자 | https://dongdongyee07.github.io/X59 | 001~010 |
+| X60 | 갱도민 여자 | https://dongdongyee07.github.io/X60 | 001~010 |
+| X61 | 고림민 남자 | https://dongdongyee07.github.io/X61 | 001~010 |
+| X62 | 고림민 여자 | https://dongdongyee07.github.io/X62 | 001~010 |
+| X63 | 수변민 남자 | https://dongdongyee07.github.io/X63 | 001~010 |
+| X64 | 수변민 여자 | https://dongdongyee07.github.io/X64 | 001~010 |
+| X65 | 레시 남자 | https://dongdongyee07.github.io/X65 | 001~010 |
+| X66 | 레시 여자 | https://dongdongyee07.github.io/X66 | 001~010 |
+| X67 | 볼콜라키 수도사 | https://dongdongyee07.github.io/X67 | 001~010 |
+| X68 | 볼콜라키 수녀 | https://dongdongyee07.github.io/X68 | 001~010 |
