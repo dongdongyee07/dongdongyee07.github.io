@@ -4,147 +4,147 @@
 
 이미지 주소 규칙: `https://dongdongyee07.github.io/i/코드_번호.webp` (예: `i/ST_001.webp`)
 
-번호는 인물마다 겹치는 그림 없이 001부터 차례로 붙어 있다. 001 기본 초상, 002~022 표정, 023 가린 초상(???용), 행동 컷이 있는 인물은 그 뒤 024~053에 행동 컷. (2026-12-14 16시에 미리보기 첫 화면에 기본 초상이 보이도록 가린 초상을 000에서 023으로 옮겼다.) 예전에는 감정 49종(002~050)마다 칸을 두고 같은 그림을 여러 칸에 복사해 두었으나 2026-12-14에 겹치는 것을 지웠다.
+번호는 인물마다 겹치는 그림 없이 001부터 차례로 붙어 있다. 001 기본 초상, 002~022 표정, 023 가린 초상(???용), 여자 인물 67명은 그 뒤 024~044에 일상 21종, 045~047에 교감 3종(2026-12-15). 예전 행동 컷은 남자 5명(SV AB AC AD AN)만 024~053에 남아 있다. (2026-12-14 16시에 미리보기 첫 화면에 기본 초상이 보이도록 가린 초상을 000에서 023으로 옮겼다.) 예전에는 감정 49종(002~050)마다 칸을 두고 같은 그림을 여러 칸에 복사해 두었으나 2026-12-14에 겹치는 것을 지웠다.
 
 | 코드 | 이름 | 링크 | 상태 |
 |---|---|---|---|
 | DZ | 드로즈도프 | https://dongdongyee07.github.io/DZ | 001~023 |
-| ST | 스테판 | https://dongdongyee07.github.io/ST | 001~053 (2026-12-14 새 초상) |
+| ST | 스테판 | https://dongdongyee07.github.io/ST | 001~047 (2026-12-14 새 초상) |
 | SV | 사바 | https://dongdongyee07.github.io/SV | 001~053 (2026-12-14 새 초상) |
-| BR | 베레스타 | https://dongdongyee07.github.io/BR | 001~023 (2026-12-14 새 초상) |
+| BR | 베레스타 | https://dongdongyee07.github.io/BR | 001~047 (2026-12-14 새 초상) |
 | KZ | 카지미에시 | https://dongdongyee07.github.io/KZ | 001~023 (2026-12-14 새 초상) |
-| GN | 그루냐 | https://dongdongyee07.github.io/GN | 001~023 |
-| TR | 테렌티 | https://dongdongyee07.github.io/TR | 001~023 (2026-12-14 새 초상) |
+| GN | 그루냐 | https://dongdongyee07.github.io/GN | 001~047 |
+| TR | 테렌티 | https://dongdongyee07.github.io/TR | 001~044 (2026-12-14 새 초상) |
 | ON | 오누프리 | https://dongdongyee07.github.io/ON | 001~023 |
-| NK | 니칸드르 | https://dongdongyee07.github.io/NK | 001~023 (2026-12-14 새 초상) |
-| BL | 벨랴예프 | https://dongdongyee07.github.io/BL | 001~023 (2026-12-14 새 초상) |
-| YD | 예브도키야 | https://dongdongyee07.github.io/YD | 001~023 |
-| AK | 아쿨리나 | https://dongdongyee07.github.io/AK | 001~023 |
-| UG | 울게리 | https://dongdongyee07.github.io/UG | 001~023 (2026-12-14 새 초상) |
+| NK | 니칸드르 | https://dongdongyee07.github.io/NK | 001~047 (2026-12-14 새 초상) |
+| BL | 벨랴예프 | https://dongdongyee07.github.io/BL | 001~047 (2026-12-14 새 초상) |
+| YD | 예브도키야 | https://dongdongyee07.github.io/YD | 001~047 |
+| AK | 아쿨리나 | https://dongdongyee07.github.io/AK | 001~047 |
+| UG | 울게리 | https://dongdongyee07.github.io/UG | 001~047 (2026-12-14 새 초상) |
 | GR | 게라심 | https://dongdongyee07.github.io/GR | 001~023 |
-| FV | 페브로니야 | https://dongdongyee07.github.io/FV | 001~023 |
-| LV | 레프 | https://dongdongyee07.github.io/LV | 001~023 (2026-12-14 새 초상) |
+| FV | 페브로니야 | https://dongdongyee07.github.io/FV | 001~047 |
+| LV | 레프 | https://dongdongyee07.github.io/LV | 001~047 (2026-12-14 새 초상) |
 | TS | 타라스 | https://dongdongyee07.github.io/TS | 001~023 |
 | VL | 폰 리벤 | https://dongdongyee07.github.io/VL | 001~023 |
 | BB | 바트바야르 | https://dongdongyee07.github.io/BB | 001~023 |
-| DM | 다리마 | https://dongdongyee07.github.io/DM | 001~023 |
+| DM | 다리마 | https://dongdongyee07.github.io/DM | 001~047 |
 | SD | 쑨 더하이 | https://dongdongyee07.github.io/SD | 001~023 |
 | IP | 이폴리트 | https://dongdongyee07.github.io/IP | 001~023 |
 | PH | 프로호르 | https://dongdongyee07.github.io/PH | 001~023 |
-| DB | 도브리냐 | https://dongdongyee07.github.io/DB | 001~023 (2026-12-14 새 초상) |
+| DB | 도브리냐 | https://dongdongyee07.github.io/DB | 001~044 (2026-12-14 새 초상) |
 | MY | 미르자 유누스 | https://dongdongyee07.github.io/MY | 001~023 |
 | KU | 쿠즈마 | https://dongdongyee07.github.io/KU | 001~023 |
-| MF | 마르파 | https://dongdongyee07.github.io/MF | 001~023 |
+| MF | 마르파 | https://dongdongyee07.github.io/MF | 001~047 |
 | MT | 미챠이 | https://dongdongyee07.github.io/MT | 001~023 |
 | YK | 얀카 | https://dongdongyee07.github.io/YK | 001~023 |
 | YF | 예핌 | https://dongdongyee07.github.io/YF | 001~023 |
 | HT | 하르트만 | https://dongdongyee07.github.io/HT | 001~023 |
-| UL | 울랴나 | https://dongdongyee07.github.io/UL | 001~023 (2026-12-14 새 초상) |
+| UL | 울랴나 | https://dongdongyee07.github.io/UL | 001~047 (2026-12-14 새 초상) |
 | AF | 안핌 | https://dongdongyee07.github.io/AF | 001~023 |
-| PS | 파샤 할멈 | https://dongdongyee07.github.io/PS | 001~023 |
-| BZ | 공작부인 | https://dongdongyee07.github.io/BZ | 001~023 |
+| PS | 파샤 할멈 | https://dongdongyee07.github.io/PS | 001~044 |
+| BZ | 공작부인 | https://dongdongyee07.github.io/BZ | 001~047 |
 | SK | 스타리크 | https://dongdongyee07.github.io/SK | 001~023 (2026-12-14 새 초상) |
 | RK | 라시트 | https://dongdongyee07.github.io/RK | 001~023 |
 | MZ | 모로조프 | https://dongdongyee07.github.io/MZ | 001~023 |
 | NI | 황태자 니콜라이 | https://dongdongyee07.github.io/NI | 001~023 |
 | SL | 스트렐초프 | https://dongdongyee07.github.io/SL | 001~023 |
 | IN | 인노켄티 | https://dongdongyee07.github.io/IN | 001~023 |
-| KF | 크라프트 | https://dongdongyee07.github.io/KF | 001~035 |
-| SF | 세라피온 | https://dongdongyee07.github.io/SF | 001~023 (2026-12-14 새 초상) |
-| LR | 루케리야 | https://dongdongyee07.github.io/LR | 001~023 |
-| NN | 네닐라 | https://dongdongyee07.github.io/NN | 001~023 |
-| ER | 에로 | https://dongdongyee07.github.io/ER | 001~023 (2026-12-14 새 초상) |
+| KF | 크라프트 | https://dongdongyee07.github.io/KF | 001~047 |
+| SF | 세라피온 | https://dongdongyee07.github.io/SF | 001~047 (2026-12-14 새 초상) |
+| LR | 루케리야 | https://dongdongyee07.github.io/LR | 001~047 |
+| NN | 네닐라 | https://dongdongyee07.github.io/NN | 001~044 |
+| ER | 에로 | https://dongdongyee07.github.io/ER | 001~047 (2026-12-14 새 초상) |
 | BG | 베르크 | https://dongdongyee07.github.io/BG | 001~023 |
-| OA | 오나 | https://dongdongyee07.github.io/OA | 001~023 |
-| HN | 한나 | https://dongdongyee07.github.io/HN | 001~023 |
+| OA | 오나 | https://dongdongyee07.github.io/OA | 001~047 |
+| HN | 한나 | https://dongdongyee07.github.io/HN | 001~047 |
 | YA | 야코프 | https://dongdongyee07.github.io/YA | 001~023 |
-| FX | 펠릭스 | https://dongdongyee07.github.io/FX | 001~023 (2026-12-14 새 초상) |
-| VV | 바르바라 | https://dongdongyee07.github.io/VV | 001~023 |
-| LZ | 라자레프 | https://dongdongyee07.github.io/LZ | 001~023 (2026-12-14 새 초상) |
+| FX | 펠릭스 | https://dongdongyee07.github.io/FX | 001~047 (2026-12-14 새 초상) |
+| VV | 바르바라 | https://dongdongyee07.github.io/VV | 001~047 |
+| LZ | 라자레프 | https://dongdongyee07.github.io/LZ | 001~047 (2026-12-14 새 초상) |
 | SS | 스타시스 | https://dongdongyee07.github.io/SS | 001~023 |
 | PL | 파블로프 | https://dongdongyee07.github.io/PL | 001~023 (2026-12-14 새 초상) |
 | AV | 아바쿰 | https://dongdongyee07.github.io/AV | 001~023 |
-| LD | 리디야 | https://dongdongyee07.github.io/LD | 001~053 |
+| LD | 리디야 | https://dongdongyee07.github.io/LD | 001~047 |
 | SA | 사벨리 | https://dongdongyee07.github.io/SA | 001~023 |
-| UT | 울리타 | https://dongdongyee07.github.io/UT | 001~023 |
+| UT | 울리타 | https://dongdongyee07.github.io/UT | 001~047 |
 | DF | 도로페이 | https://dongdongyee07.github.io/DF | 001~023 |
-| FT | 포티 | https://dongdongyee07.github.io/FT | 001~023 (2026-12-14 새 초상) |
+| FT | 포티 | https://dongdongyee07.github.io/FT | 001~047 (2026-12-14 새 초상) |
 | CH | 체르넨코 | https://dongdongyee07.github.io/CH | 001~023 |
-| GZ | 그루즈드 | https://dongdongyee07.github.io/GZ | 001~023 (2026-12-14 새 초상) |
-| KR | 흐리스티나 | https://dongdongyee07.github.io/KR | 001~053 |
-| SO | 솔로미야 | https://dongdongyee07.github.io/SO | 001~023 |
+| GZ | 그루즈드 | https://dongdongyee07.github.io/GZ | 001~047 (2026-12-14 새 초상) |
+| KR | 흐리스티나 | https://dongdongyee07.github.io/KR | 001~047 |
+| SO | 솔로미야 | https://dongdongyee07.github.io/SO | 001~047 |
 | GV | 가브릴라 | https://dongdongyee07.github.io/GV | 001~023 |
-| LA | 라다 | https://dongdongyee07.github.io/LA | 001~023 |
+| LA | 라다 | https://dongdongyee07.github.io/LA | 001~047 |
 | FL | 필라레트 | https://dongdongyee07.github.io/FL | 001~023 |
 | YM | 예멜랴 | https://dongdongyee07.github.io/YM | 001~023 |
-| VR | 베라 | https://dongdongyee07.github.io/VR | 001~023 |
-| AS | 아이술루 | https://dongdongyee07.github.io/AS | 001~053 |
+| VR | 베라 | https://dongdongyee07.github.io/VR | 001~047 |
+| AS | 아이술루 | https://dongdongyee07.github.io/AS | 001~047 |
 | US | 우샤코프 | https://dongdongyee07.github.io/US | 001~023 (2026-12-14 새 초상) |
 | AT | 아나스타스 | https://dongdongyee07.github.io/AT | 001~023 |
-| SN | 사티나이 | https://dongdongyee07.github.io/SN | 001~023 |
-| MN | 마리아나 | https://dongdongyee07.github.io/MN | 001~023 |
+| SN | 사티나이 | https://dongdongyee07.github.io/SN | 001~047 |
+| MN | 마리아나 | https://dongdongyee07.github.io/MN | 001~047 |
 | AH | 아르샤크 | https://dongdongyee07.github.io/AH | 001~023 |
-| ZL | 젤레나 | https://dongdongyee07.github.io/ZL | 001~023 (2026-12-14 새 초상) |
-| TV | 타라소프 | https://dongdongyee07.github.io/TV | 001~023 (2026-12-14 새 초상) |
-| EM | 에밀리안 | https://dongdongyee07.github.io/EM | 001~023 (2026-12-14 새 초상) |
+| ZL | 젤레나 | https://dongdongyee07.github.io/ZL | 001~047 (2026-12-14 새 초상) |
+| TV | 타라소프 | https://dongdongyee07.github.io/TV | 001~047 (2026-12-14 새 초상) |
+| EM | 에밀리안 | https://dongdongyee07.github.io/EM | 001~047 (2026-12-14 새 초상) |
 | KO | 코르프 | https://dongdongyee07.github.io/KO | 001~023 |
 | AB | 아슬란베크 | https://dongdongyee07.github.io/AB | 001~053 |
-| BV | 보로비크 | https://dongdongyee07.github.io/BV | 001~023 (2026-12-14 새 초상) |
+| BV | 보로비크 | https://dongdongyee07.github.io/BV | 001~047 (2026-12-14 새 초상) |
 | ZR | 자우르 | https://dongdongyee07.github.io/ZR | 001~023 |
-| TA | 타미라 | https://dongdongyee07.github.io/TA | 001~023 |
-| EL | 엘리세이 | https://dongdongyee07.github.io/EL | 001~023 (2026-12-14 새 초상) |
+| TA | 타미라 | https://dongdongyee07.github.io/TA | 001~047 |
+| EL | 엘리세이 | https://dongdongyee07.github.io/EL | 001~047 (2026-12-14 새 초상) |
 | GS | 가산 | https://dongdongyee07.github.io/GS | 001~023 (2026-12-14 새 초상) |
 | HV | 호반네스 | https://dongdongyee07.github.io/HV | 001~023 (2026-12-14 새 초상) |
-| MH | 메흐디 | https://dongdongyee07.github.io/MH | 001~023 (2026-12-14 새 초상) |
+| MH | 메흐디 | https://dongdongyee07.github.io/MH | 001~047 (2026-12-14 새 초상) |
 | OZ | 오라즈 | https://dongdongyee07.github.io/OZ | 001~023 (2026-12-14 새 초상) |
-| VS | 베스나 | https://dongdongyee07.github.io/VS | 001~023 (2026-12-14 새 초상) |
+| VS | 베스나 | https://dongdongyee07.github.io/VS | 001~047 (2026-12-14 새 초상) |
 | RD | 루다 | https://dongdongyee07.github.io/RD | 001~023 |
-| DE | 드레마 | https://dongdongyee07.github.io/DE | 001~023 |
+| DE | 드레마 | https://dongdongyee07.github.io/DE | 001~044 |
 | BO | 보르 | https://dongdongyee07.github.io/BO | 001~023 |
 | AD | 애시다운 | https://dongdongyee07.github.io/AD | 001~053 |
 | FN | 페널 | https://dongdongyee07.github.io/FN | 001~023 |
-| CW | 콜드웰 | https://dongdongyee07.github.io/CW | 001~023 (2026-12-14 새 초상) |
+| CW | 콜드웰 | https://dongdongyee07.github.io/CW | 001~047 (2026-12-14 새 초상) |
 | WX | 확스턴 | https://dongdongyee07.github.io/WX | 001~023 |
 | RE | 리드 | https://dongdongyee07.github.io/RE | 001~023 |
 | HZ | 홀체르 | https://dongdongyee07.github.io/HZ | 001~023 |
 | BT | 브란트 | https://dongdongyee07.github.io/BT | 001~023 |
 | LM | 레만 | https://dongdongyee07.github.io/LM | 001~023 |
-| KL | 켈러 | https://dongdongyee07.github.io/KL | 001~023 (2026-12-14 새 초상) |
+| KL | 켈러 | https://dongdongyee07.github.io/KL | 001~047 (2026-12-14 새 초상) |
 | RT | 라이틀 | https://dongdongyee07.github.io/RT | 001~023 |
 | YL | 일마즈 | https://dongdongyee07.github.io/YL | 001~023 |
 | OH | 오르한 | https://dongdongyee07.github.io/OH | 001~023 |
 | RS | 레쉰 파샤 | https://dongdongyee07.github.io/RS | 001~023 (2026-12-14 새 초상) |
-| ZE | 제키 | https://dongdongyee07.github.io/ZE | 001~023 (2026-12-14 새 초상) |
+| ZE | 제키 | https://dongdongyee07.github.io/ZE | 001~047 (2026-12-14 새 초상) |
 | DV | 다부트 | https://dongdongyee07.github.io/DV | 001~023 |
 | GW | 관 원산 | https://dongdongyee07.github.io/GW | 001~023 |
 | LJ | 라마 졸번 | https://dongdongyee07.github.io/LJ | 001~023 |
 | YO | 염 노인 | https://dongdongyee07.github.io/YO | 001~023 |
-| TE | 테무르 | https://dongdongyee07.github.io/TE | 001~023 (2026-12-14 새 초상) |
-| ED | 에르데넨 | https://dongdongyee07.github.io/ED | 001~023 (2026-12-14 새 초상) |
+| TE | 테무르 | https://dongdongyee07.github.io/TE | 001~047 (2026-12-14 새 초상) |
+| ED | 에르데넨 | https://dongdongyee07.github.io/ED | 001~047 (2026-12-14 새 초상) |
 | AR | 아라키 | https://dongdongyee07.github.io/AR | 001~023 (2026-12-14 새 초상) |
-| MR | 모리 | https://dongdongyee07.github.io/MR | 001~023 (2026-12-14 새 초상) |
+| MR | 모리 | https://dongdongyee07.github.io/MR | 001~047 (2026-12-14 새 초상) |
 | OG | 오가타 | https://dongdongyee07.github.io/OG | 001~023 |
-| HY | 하야시 | https://dongdongyee07.github.io/HY | 001~023 (2026-12-14 새 초상) |
+| HY | 하야시 | https://dongdongyee07.github.io/HY | 001~047 (2026-12-14 새 초상) |
 | DC | 몽클레르 | https://dongdongyee07.github.io/DC | 001~023 |
-| EE | 생라파엘 | https://dongdongyee07.github.io/EE | 001~053 |
-| GB | 베르나르 | https://dongdongyee07.github.io/GB | 001~023 (2026-12-14 새 초상) |
+| EE | 생라파엘 | https://dongdongyee07.github.io/EE | 001~047 |
+| GB | 베르나르 | https://dongdongyee07.github.io/GB | 001~047 (2026-12-14 새 초상) |
 | AC | 콜트레인 | https://dongdongyee07.github.io/AC | 001~053 (2026-12-14 새 초상) |
 | AN | 아니심 | https://dongdongyee07.github.io/AN | 001~054 (2026-12-14 새 초상) |
 | GG | 게오르기 | https://dongdongyee07.github.io/GG | 001~023 (2026-12-14 새 초상) |
 | KP | 쿠프리얀 | https://dongdongyee07.github.io/KP | 001~023 (2026-12-14 새 초상) |
 | LK | 루키얀 | https://dongdongyee07.github.io/LK | 001~023 (2026-12-14 새 초상) |
-| MV | 마트베이 | https://dongdongyee07.github.io/MV | 001~023 (2026-12-14 새 초상) |
+| MV | 마트베이 | https://dongdongyee07.github.io/MV | 001~047 (2026-12-14 새 초상) |
 | NF | 니키포르 | https://dongdongyee07.github.io/NF | 001~023 (2026-12-14 새 초상) |
-| NZ | 나자르 | https://dongdongyee07.github.io/NZ | 001~023 (2026-12-14 새 초상) |
-| OR | 오를렌코 | https://dongdongyee07.github.io/OR | 001~023 (2026-12-14 새 초상) |
+| NZ | 나자르 | https://dongdongyee07.github.io/NZ | 001~047 (2026-12-14 새 초상) |
+| OR | 오를렌코 | https://dongdongyee07.github.io/OR | 001~047 (2026-12-14 새 초상) |
 | PV | 파벨 | https://dongdongyee07.github.io/PV | 001~023 (2026-12-14 새 초상) |
 | RH | 홀러웨이 | https://dongdongyee07.github.io/RH | 001~023 |
 | SC | 크로 | https://dongdongyee07.github.io/SC | 001~023 (2026-12-14 새 초상) |
 | SP | 스피리돈 | https://dongdongyee07.github.io/SP | 001~023 (2026-12-14 새 초상) |
-| TM | 티모페이 | https://dongdongyee07.github.io/TM | 001~023 (2026-12-14 새 초상) |
-| YG | 예고르 | https://dongdongyee07.github.io/YG | 001~023 (2026-12-14 새 초상) |
+| TM | 티모페이 | https://dongdongyee07.github.io/TM | 001~047 (2026-12-14 새 초상) |
+| YG | 예고르 | https://dongdongyee07.github.io/YG | 001~044 (2026-12-14 새 초상) |
 | YR | 예레메이 | https://dongdongyee07.github.io/YR | 001~023 (2026-12-14 새 초상) |
-| ZK | 자하르 | https://dongdongyee07.github.io/ZK | 001~023 (2026-12-14 새 초상) |
+| ZK | 자하르 | https://dongdongyee07.github.io/ZK | 001~047 (2026-12-14 새 초상) |
 
 ---
 
@@ -513,7 +513,8 @@
 
 | 묶음 | 짧은 주소 |
 |---|---|
-| 인물 행동·장면 컷 (051~080, 완료분) | https://dongdongyee07.github.io/siran/act/ |
+| 여자 인물 67명 일상 컷 (024~047) | https://dongdongyee07.github.io/siran/daily/ |
+| 남자 인물 예전 행동·장면 컷 (5명, 024~053) | https://dongdongyee07.github.io/siran/act/ |
 | 야수 144종 (제미나이 확정본) | https://dongdongyee07.github.io/siran/beasts/ |
 | 야수 실패작 (NovelAI판 원본·변종·제외 컷) | https://dongdongyee07.github.io/siran/beasts-old/ |
 | 배경 179곳 (글자 없음) | https://dongdongyee07.github.io/siran/bg/ |
@@ -538,13 +539,15 @@
 
 # 인물 행동·장면 컷
 
-`i/코드_051.webp`~`i/코드_080.webp` (완료된 인물만)
+여자 인물: `i/코드_024.webp`~`i/코드_047.webp` — 024 실내 수면 · 025 야영 · 026 식사 · 027 도보 이동 · 028 치료중 · 029 사망 · 030 갇힘 · 031 고문 당한 뒤 · 032 사형 직전 · 033 평소 일 · 034 독서 · 035 혹한 · 036 훈련 · 037 열차 이동 · 038 탈것 · 039 검문 · 040 기적이 멎는 순간 · 041 굶주림 · 042 기도 · 043 음주(일부는 차) · 044 수술·이식 뒤 · 045 교감: 머리 쓰다듬기 · 046 교감: 볼 꼬집기 · 047 교감: 안아 달라고. 교감 없는 TR DB YG PS NN DE는 044까지.
 
-| OL | 올레샤 | https://dongdongyee07.github.io/OL | 001~023 (2026-12-14 새 초상) |
-| LI | 리시카 | https://dongdongyee07.github.io/LI | 001~023 (2026-12-14 새 초상) |
-| SU | 수란 | https://dongdongyee07.github.io/SU | 001~023 (2026-12-14 새 초상) |
-| MS | 미로슬라바 | https://dongdongyee07.github.io/MS | 001~023 (2026-12-14 새 초상) |
-| UN | 우스티냐 | https://dongdongyee07.github.io/UN | 001~023 (2026-12-14 새 초상) |
+남자 인물 예전 행동 컷: SV AB AC AD AN의 `i/코드_024.webp`~`053`(AN은 054)
+
+| OL | 올레샤 | https://dongdongyee07.github.io/OL | 001~047 (2026-12-14 새 초상) |
+| LI | 리시카 | https://dongdongyee07.github.io/LI | 001~047 (2026-12-14 새 초상) |
+| SU | 수란 | https://dongdongyee07.github.io/SU | 001~047 (2026-12-14 새 초상) |
+| MS | 미로슬라바 | https://dongdongyee07.github.io/MS | 001~047 (2026-12-14 새 초상) |
+| UN | 우스티냐 | https://dongdongyee07.github.io/UN | 001~047 (2026-12-14 새 초상) |
 | VO | 보이슬라프 | https://dongdongyee07.github.io/VO | 001~023 (2026-12-14 새 초상) |
 
 ## 단역 68종 (이름 없는 인물, 얼굴을 가림)
