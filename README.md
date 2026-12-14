@@ -11,7 +11,7 @@
 | DZ | 드로즈도프 | https://dongdongyee07.github.io/DZ | 001~023 |
 | ST | 스테판 | https://dongdongyee07.github.io/ST | 001~053 (2026-12-14 새 초상) |
 | SV | 사바 | https://dongdongyee07.github.io/SV | 001~053 (2026-12-14 새 초상) |
-| BR | 베레스타 | https://dongdongyee07.github.io/BR | 001~023 |
+| BR | 베레스타 | https://dongdongyee07.github.io/BR | 001~023 (2026-12-14 새 초상) |
 | KZ | 카지미에시 | https://dongdongyee07.github.io/KZ | 001~023 (2026-12-14 새 초상) |
 | GN | 그루냐 | https://dongdongyee07.github.io/GN | 001~023 |
 | TR | 테렌티 | https://dongdongyee07.github.io/TR | 001~023 (2026-12-14 새 초상) |
@@ -39,7 +39,7 @@
 | YK | 얀카 | https://dongdongyee07.github.io/YK | 001~023 |
 | YF | 예핌 | https://dongdongyee07.github.io/YF | 001~023 |
 | HT | 하르트만 | https://dongdongyee07.github.io/HT | 001~023 |
-| UL | 울랴나 | https://dongdongyee07.github.io/UL | 001~023 |
+| UL | 울랴나 | https://dongdongyee07.github.io/UL | 001~023 (2026-12-14 새 초상) |
 | AF | 안핌 | https://dongdongyee07.github.io/AF | 001~023 |
 | PS | 파샤 할멈 | https://dongdongyee07.github.io/PS | 001~023 |
 | BZ | 공작부인 | https://dongdongyee07.github.io/BZ | 001~023 |
@@ -97,7 +97,7 @@
 | HV | 호반네스 | https://dongdongyee07.github.io/HV | 001~023 (2026-12-14 새 초상) |
 | MH | 메흐디 | https://dongdongyee07.github.io/MH | 001~023 (2026-12-14 새 초상) |
 | OZ | 오라즈 | https://dongdongyee07.github.io/OZ | 001~023 (2026-12-14 새 초상) |
-| VS | 베스나 | https://dongdongyee07.github.io/VS | 001~023 |
+| VS | 베스나 | https://dongdongyee07.github.io/VS | 001~023 (2026-12-14 새 초상) |
 | RD | 루다 | https://dongdongyee07.github.io/RD | 001~023 |
 | DE | 드레마 | https://dongdongyee07.github.io/DE | 001~023 |
 | BO | 보르 | https://dongdongyee07.github.io/BO | 001~023 |
@@ -129,7 +129,7 @@
 | EE | 생라파엘 | https://dongdongyee07.github.io/EE | 001~053 |
 | GB | 베르나르 | https://dongdongyee07.github.io/GB | 001~023 (2026-12-14 새 초상) |
 | AC | 콜트레인 | https://dongdongyee07.github.io/AC | 001~053 (2026-12-14 새 초상) |
-| AN | 아니심 | https://dongdongyee07.github.io/AN | 001~044 |
+| AN | 아니심 | https://dongdongyee07.github.io/AN | 001~054 (2026-12-14 새 초상) |
 | GG | 게오르기 | https://dongdongyee07.github.io/GG | 001~023 (2026-12-14 새 초상) |
 | KP | 쿠프리얀 | https://dongdongyee07.github.io/KP | 001~023 (2026-12-14 새 초상) |
 | LK | 루키얀 | https://dongdongyee07.github.io/LK | 001~023 (2026-12-14 새 초상) |
@@ -540,8 +540,9 @@
 
 `i/코드_051.webp`~`i/코드_080.webp` (완료된 인물만)
 
+| OL | 올레샤 | https://dongdongyee07.github.io/OL | 001~023 (2026-12-14 새 초상) |
 
-## 단역 58종 (이름 없는 인물, 얼굴을 가림)
+## 단역 68종 (이름 없는 인물, 얼굴을 가림)
 
 인물과 같은 `i/` 폴더에 `X01_001.webp` 꼴로 있다. 001 기본, 002 기쁨·호의 · 003 분노·적대 · 004 슬픔·낙담 · 005 놀람 · 006 공포 · 007 당황·난처 · 008 의심·경계 · 009 거절·무시 · 010 부탁·애원.
 
