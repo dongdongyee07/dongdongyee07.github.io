@@ -154,7 +154,7 @@
 
 이미지 주소 규칙: `https://dongdongyee07.github.io/y/Y종번호_01.webp` (예: `y/Y001_01.webp`)
 
-2026-12-15부터 이 저장소에는 **01 도감(사람 실루엣과 눈금, 크기 비교용)만** 둔다. 머리·조우·위협·공격·부상·쓰러짐·부산물 등 장면 컷은 잉크 판화풍(NovelAI)으로 새로 만들어 두 번째 저장소(`dongdongyee07/eden1894-img2`)에 올린다. 예전 제미나이 장면 컷 1,066장은 노트북 `_야수\제미나이\images`와 이 저장소의 git 기록에 남아 있다.
+2026-12-15부터 이 저장소에는 **01 도감(사람 실루엣과 눈금, 크기 비교용)만** 둔다. 야수 그림 본편은 잉크 판화풍(NovelAI) 1,210장으로, 두 번째 저장소에 있다: `https://dongdongyee07.github.io/eden1894-img2/y/Y종번호_컷번호.webp` (전체 보기 `/eden1894-img2/y/`, si-ran `/siran/beasts/`). 이 저장소의 제미나이 01은 크기 비교용(`/siran/beasts-size/`). 예전 제미나이 장면 컷 1,066장은 노트북 `_야수\제미나이\images`와 이 저장소의 git 기록에 남아 있다.
 
 | 컷 | 뜻 |
 |---|---|
@@ -508,7 +508,8 @@
 |---|---|
 | 여자 인물 67명 일상 컷 (024~047) | https://dongdongyee07.github.io/siran/daily/ |
 | 남자 인물 예전 행동·장면 컷 (5명, 024~053) | https://dongdongyee07.github.io/siran/act/ |
-| 야수 144종 도감 · 크기 비교 (제미나이판) | https://dongdongyee07.github.io/siran/beasts/ |
+| 야수 144종 잉크판 (1,210장, 두 번째 저장소) | https://dongdongyee07.github.io/siran/beasts/ |
+| 야수 144종 도감 · 크기 비교 (제미나이판) | https://dongdongyee07.github.io/siran/beasts-size/ |
 | 배경 179곳 (글자 없음) | https://dongdongyee07.github.io/siran/bg/ |
 | 배경 179곳 (한국어 이름) | https://dongdongyee07.github.io/siran/bgk/ |
 | 지도 51장 | https://dongdongyee07.github.io/siran/maps/ |
