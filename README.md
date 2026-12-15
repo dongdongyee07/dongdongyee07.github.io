@@ -508,8 +508,7 @@
 |---|---|
 | 여자 인물 67명 일상 컷 (024~047) | https://dongdongyee07.github.io/siran/daily/ |
 | 남자 인물 예전 행동·장면 컷 (5명, 024~053) | https://dongdongyee07.github.io/siran/act/ |
-| 야수 144종 (제미나이 확정본) | https://dongdongyee07.github.io/siran/beasts/ |
-| 야수 실패작 (NovelAI판 원본·변종·제외 컷) | https://dongdongyee07.github.io/siran/beasts-old/ |
+| 야수 144종 도감 · 크기 비교 (제미나이판) | https://dongdongyee07.github.io/siran/beasts/ |
 | 배경 179곳 (글자 없음) | https://dongdongyee07.github.io/siran/bg/ |
 | 배경 179곳 (한국어 이름) | https://dongdongyee07.github.io/siran/bgk/ |
 | 지도 51장 | https://dongdongyee07.github.io/siran/maps/ |
