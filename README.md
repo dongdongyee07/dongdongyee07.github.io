@@ -508,7 +508,7 @@
 |---|---|
 | 여자 인물 67명 일상 컷 (024~047) | https://dongdongyee07.github.io/siran/daily/ |
 | 남자 인물 예전 행동·장면 컷 (5명, 024~053) | https://dongdongyee07.github.io/siran/act/ |
-| 야수 144종 (잉크판 1,210장 + 크기 비교 144장, 두 번째 저장소) | https://dongdongyee07.github.io/siran/beasts/ |
+| 야수 146종 (잉크판 1,230장 + 크기 비교 146장, 두 번째 저장소. 145·146은 히말라야의 두 용) | https://dongdongyee07.github.io/siran/beasts/ |
 | 배경 179곳 (글자 없음) | https://dongdongyee07.github.io/siran/bg/ |
 | 배경 179곳 (한국어 이름) | https://dongdongyee07.github.io/siran/bgk/ |
 | 지도 51장 | https://dongdongyee07.github.io/siran/maps/ |
